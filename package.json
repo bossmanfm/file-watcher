@@ -1,0 +1,16 @@
+{
+  "name": "file-watcher",
+  "version": "1.0.0",
+  "description": "Watch files and run commands on changes",
+  "main": "src/cli.js",
+  "bin": { "fwatch": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js" },
+  "keywords": ["file", "watcher", "watch", "cli"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "chokidar": "^3.5.3",
+    "commander": "^11.0.0"
+  }
+}
